@@ -41,7 +41,7 @@
 
   function createUi() {
     const heroCard = document.querySelector('.heroCard');
-    const host = heroCard?.querySelector('.heroLocation');
+    const host = document.querySelector('.heroLocation');
     if (!heroCard || !host) return false;
 
     if (host.dataset.nearbyReady !== '1') {
@@ -84,7 +84,8 @@
         <div id="slLiveContext" class="slLiveContext"><span>Hledám nejbližší evidované obchody…</span></div>
         <div id="slLiveStores" class="slLiveStores"></div>
         <div id="slLiveDeals" class="slLiveDeals slLiveNearbyDeals" hidden></div>`;
-      heroCard.insertBefore(result, host);
+      if (host.parentElement === heroCard) heroCard.insertBefore(result, host);
+      else heroCard.appendChild(result);
     }
 
     resetLocateButton();
