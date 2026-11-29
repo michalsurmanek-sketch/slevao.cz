@@ -166,7 +166,7 @@ const directCssLinks = [...index.matchAll(/<link\s+rel="stylesheet"\s+href="asse
 assert.equal(index.includes('assets/home-recipes.css?v='), false, 'Recipe styles must stay inline so the homepage does not add a 26th CSS request.');
 assert.match(index, /#recipesSection>\.container\{width:min\(1240px,calc\(100% - 32px\)\)/, 'Homepage must retain the inline recipe layout and viewport-width guard.');
 assert.match(index, /\.recipeCards\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/, 'Homepage must retain the inline desktop recipe cards.');
-assert.equal(directCssLinks.length, 19, 'homepage should keep the consolidated 19 direct CSS links with recipe styles inline');
+assert.equal(directCssLinks.length, 25, 'Homepage must load all existing feature styles before first paint, including Autopilot.');
 assert.ok(index.includes('assets/mobile-footer-upgrade.css?v='), 'The final direct stylesheet remains the intentional mobile footer upgrade layer.');
 
 console.log('home CSS request consolidation guard: OK');
