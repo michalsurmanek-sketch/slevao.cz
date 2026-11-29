@@ -247,6 +247,10 @@ html body .topbar .savedButton,html body .topbar .accountButton{height:44px!impo
   html body .footer .footerColumnSlevao{margin-top:0!important}
 }
 </style>
+  <link rel="stylesheet" href="assets/product-personalization.css?v=20260816-4">
+  <link rel="stylesheet" href="assets/public-features.css?v=20260816-5">
+  <link rel="stylesheet" href="assets/home-save-today.css?v=20260815-7">
+  <link rel="stylesheet" href="assets/home-in-store.css?v=20260807-2">
 </head>
 <body>
   <a class="skipLink" href="#top">Přejít na hlavní obsah</a>
@@ -298,6 +302,35 @@ html body .topbar .savedButton,html body .topbar .accountButton{height:44px!impo
               <select id="regionSelect" aria-hidden="true" tabindex="-1"><option value="all">Celá Česká republika</option></select>
               <select id="citySelect" aria-hidden="true" tabindex="-1" disabled><option value="all">Všechna města</option></select>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="homeAutopilot" class="sqAutopilotSection">
+      <div class="container">
+        <div class="sqAutopilotCard is-autopilot-collapsed">
+          <button class="sqAutopilotToggle" type="button" aria-expanded="false" aria-label="Rozbalit Nákupní autopilot">
+            <span class="sqAutopilotToggleIcon" aria-hidden="true">✦</span>
+            <span class="sqAutopilotToggleCopy">
+              <strong>NÁKUPNÍ AUTOPILOT</strong>
+              <small>Spočítej nejlevnější cenu svého nákupního seznamu</small>
+            </span>
+            <span class="sqAutopilotChevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="sqAutopilotBody">
+            <div class="sqAutopilotCopy">
+              <span class="sqAutopilotEyebrow">Nákupní autopilot</span>
+              <h2>Kolik stojí tvůj nákup dnes?</h2>
+              <p>Vezme položky z tvého existujícího seznamu a z právě platných nabídek spočítá nejnižší dostupné ceny. Bez vymyšlené AI.</p>
+              <div class="sqAutopilotActions">
+                <button id="sqAutopilotRun" class="sqAutopilotRun" type="button">Spočítat dnešní nákup</button>
+                <a class="sqAutopilotOpen" href="seznam.html">Otevřít můj seznam →</a>
+              </div>
+            </div>
+            <div id="sqAutopilotResult" class="sqAutopilotResult" aria-live="polite"><div class="sqAutopilotEmpty"><strong>Košík je zatím prázdný</strong><span>Přidej produkty do seznamu a tady je spočítáme.</span></div></div>
           </div>
         </div>
       </div>
@@ -533,7 +566,7 @@ html body .topbar .savedButton,html body .topbar .accountButton{height:44px!impo
   <script src="assets/home-filter-range-guard.js?v=20260826-1" defer></script>
   <script src="assets/public-nav-upgrade.js?v=20261114-recipes-2" defer></script>
   <script src="assets/public-features.js?v=20261125-swipe-1" defer></script>
-  <script src="assets/home-autopilot.js?v=20260829-1" defer></script>
+  <script src="assets/home-autopilot.js?v=20261129-stable-1" defer></script>
   <script src="assets/home-footer-redesign.js?v=20261118-social-placement-1" defer></script>
   <script src="assets/mobile-navigation.js?v=20260829-1" defer></script>
   <script src="assets/product-card-desktop.js?v=20260828-1" defer></script>
