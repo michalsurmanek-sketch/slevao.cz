@@ -613,15 +613,20 @@
   }
 
   function init() {
-    if (document.querySelector('.sqSaveTodayButton')) return;
+    let button = document.querySelector('.sqSaveTodayButton');
+    if (button?.dataset.saveTodayReady === '1') return;
     const stats = document.querySelector('.heroStats');
     if (!stats) return;
+    if (!button) {
+      const wrap = document.createElement('div');
+      wrap.className = 'sqSaveTodayWrap';
+      wrap.innerHTML = '<button class="sqSaveTodayButton" type="button"><span>✦</span>Ušetři mi dnes peníze</button><small class="sqSaveTodayHint">Reálné dnešní ceny · skutečné pobočky · trasa</small>';
+      stats.after(wrap);
+      button = wrap.querySelector('.sqSaveTodayButton');
+    }
     const modal = createModal();
-    const wrap = document.createElement('div');
-    wrap.className = 'sqSaveTodayWrap';
-    wrap.innerHTML = '<button class="sqSaveTodayButton" type="button"><span>✦</span>Ušetři mi dnes peníze</button><small class="sqSaveTodayHint">Reálné dnešní ceny · skutečné pobočky · trasa</small>';
-    stats.after(wrap);
-    wrap.querySelector('.sqSaveTodayButton').addEventListener('click', () => openModal(modal));
+    button.dataset.saveTodayReady = '1';
+    button.addEventListener('click', () => openModal(modal));
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
