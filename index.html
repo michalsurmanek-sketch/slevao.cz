@@ -257,6 +257,8 @@ html body .topbar .savedButton,html body .topbar .accountButton{height:44px!impo
       /* Autopilot moves this panel below the hero at startup. Keep it out of
          the hero's initial height so cover cannot briefly magnify the photo. */
       html.slevaoHomeJs .heroCard > .heroNearbyPanel{display:none!important}
+      /* Do not paint collapsed content beneath the fixed mobile navigation. */
+      html body #homeAutopilot .is-autopilot-collapsed .sqAutopilotBody{display:none!important}
       /* Size the image from the stable card width, independently of content. */
       html body .hero.heroCompact .heroCard{background-size:100% auto!important}
     }
