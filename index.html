@@ -29,6 +29,7 @@
   </style>
   <script>
     (() => {
+      document.documentElement.classList.add('slevaoHomeJs');
       const internalHashes = new Set(['#top','#categoriesSection','#storesSection','#leafletsSection','#dealsSection']);
       if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
       if (internalHashes.has(location.hash)) history.replaceState(history.state, '', `${location.pathname}${location.search}`);
@@ -251,6 +252,15 @@ html body .topbar .savedButton,html body .topbar .accountButton{height:44px!impo
   <link rel="stylesheet" href="assets/public-features.css?v=20260816-5">
   <link rel="stylesheet" href="assets/home-save-today.css?v=20260815-7">
   <link rel="stylesheet" href="assets/home-in-store.css?v=20260807-2">
+  <style id="home-hero-first-paint">
+    @media(max-width:800px){
+      /* Autopilot moves this panel below the hero at startup. Keep it out of
+         the hero's initial height so cover cannot briefly magnify the photo. */
+      html.slevaoHomeJs .heroCard > .heroNearbyPanel{display:none!important}
+      /* Size the image from the stable card width, independently of content. */
+      html body .hero.heroCompact .heroCard{background-size:100% auto!important}
+    }
+  </style>
 </head>
 <body>
   <a class="skipLink" href="#top">Přejít na hlavní obsah</a>
