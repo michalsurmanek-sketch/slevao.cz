@@ -39,7 +39,7 @@ assert.equal(context.metrics.linked, 2, 'Nulová/záporná/nečíselná cena nes
 assert.equal(context.metrics.missing, 1, 'Položka bez kladné ceny se musí počítat jako chybějící.');
 assert.equal(context.metrics.savings, 4, 'Doložená úspora má vzniknout jen z platné ceny a vyšší old_price.');
 
-const runtimeVersion = '20260829-1';
+const runtimeVersion = '20261129-stable-1';
 assert.match(index, new RegExp(`assets/home-autopilot\\.js\\?v=${runtimeVersion}`), 'Homepage nenačítá aktuální Prague-safe Autopilot.');
 assert.ok(
   index.indexOf(`assets/home-autopilot.js?v=${runtimeVersion}`) < index.indexOf('assets/home-footer-redesign.js'),
