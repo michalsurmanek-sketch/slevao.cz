@@ -206,16 +206,17 @@
   }
 
   function inject() {
-    if (document.getElementById('homeAutopilot')) return;
+    const existing = document.getElementById('homeAutopilot');
+    if (existing?.dataset.autopilotReady === '1') return;
     const hero = document.querySelector('.hero');
     if (!hero) return;
 
     const getNearbySection = installMobileNearbyPlacement(hero);
     const count = activeRows().length;
-    const section = document.createElement('section');
+    const section = existing || document.createElement('section');
     section.id = 'homeAutopilot';
     section.className = 'sqAutopilotSection';
-    section.innerHTML = `
+    if (!existing) section.innerHTML = `
       <div class="container">
         <div class="sqAutopilotCard is-autopilot-collapsed">
           <button class="sqAutopilotToggle" type="button" aria-expanded="false" aria-label="Rozbalit Nákupní autopilot">
@@ -245,7 +246,9 @@
 
     const nearbySection = getNearbySection();
     const anchor = mobile.matches && nearbySection?.isConnected ? nearbySection : hero;
-    anchor.after(section);
+    if (section.previousElementSibling !== anchor) anchor.after(section);
+    section.dataset.autopilotReady = '1';
+    section.querySelector('#sqAutopilotResult').innerHTML = initialHtml(count);
 
     installAccordion(section);
 
