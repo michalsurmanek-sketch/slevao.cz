@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": "2026-11-30",
-  "generated_at": "2026-11-29T23:14:05.590030+00:00",
+  "generated_at": "2026-11-30T00:39:31.752134+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -28,16 +28,16 @@
       "cover_bytes": 42882
     },
     {
-      "store_slug": "makro",
-      "store_name": "Makro",
-      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://makro.cz",
-      "leaflet_key": "makro-caf505a0-4fae-44b8-a909-f70d06920b2c",
-      "title": "MAKRO – Maloobchod",
-      "valid_from": "2026-11-18",
-      "valid_to": "2026-12-01",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=caf505a0-4fae-44b8-a909-f70d06920b2c",
-      "cover_url": "assets/leaflet-thumbnails/81a115b6d75bbb6d45a982a8.webp",
-      "cover_bytes": 32514
+      "store_slug": "lidl",
+      "store_name": "Lidl",
+      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://lidl.cz",
+      "leaflet_key": "lidl-598d83a8-9efc-4f51-801f-98aeac94657f",
+      "title": "Aktuální leták",
+      "valid_from": "2026-11-30",
+      "valid_to": "2026-12-02",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=598d83a8-9efc-4f51-801f-98aeac94657f",
+      "cover_url": "assets/leaflet-thumbnails/8a2a78c5ef0789d7bb8a0b99.webp",
+      "cover_bytes": 44888
     },
     {
       "store_slug": "albert",
