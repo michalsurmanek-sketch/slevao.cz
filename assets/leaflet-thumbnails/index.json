@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-03",
-  "generated_at": "2026-12-03T22:43:22.320524+00:00",
+  "day": "2026-12-04",
+  "generated_at": "2026-12-03T23:19:15.923645+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -86,18 +86,6 @@
       "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a21de6c8-d706-4132-b4f0-a5c567867dcd",
       "cover_url": "assets/leaflet-thumbnails/cb83da4bf361af4556e9f454.webp",
       "cover_bytes": 44198
-    },
-    {
-      "store_slug": "bauhaus",
-      "store_name": "Bauhaus",
-      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://bauhaus.cz",
-      "leaflet_key": "bauhaus-900a2cac-2b6f-43e1-85b8-18968f46e575",
-      "title": "Katalog Listopad – 33 stran",
-      "valid_from": "2026-10-30",
-      "valid_to": "2026-12-03",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=900a2cac-2b6f-43e1-85b8-18968f46e575",
-      "cover_url": "assets/leaflet-thumbnails/3e5a938fad5827b739ea0fd8.webp",
-      "cover_bytes": 40788
     }
   ]
 }
