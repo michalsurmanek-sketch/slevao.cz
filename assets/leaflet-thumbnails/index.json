@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": "2026-12-04",
-  "generated_at": "2026-12-04T06:46:32.177218+00:00",
+  "generated_at": "2026-12-04T07:17:21.232122+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -86,6 +86,18 @@
       "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a21de6c8-d706-4132-b4f0-a5c567867dcd",
       "cover_url": "assets/leaflet-thumbnails/cb83da4bf361af4556e9f454.webp",
       "cover_bytes": 44198
+    },
+    {
+      "store_slug": "bauhaus",
+      "store_name": "Bauhaus",
+      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://bauhaus.cz",
+      "leaflet_key": "bauhaus-b3bce98f-66e4-42fb-967d-b2127c7cd4da",
+      "title": "Katalog Prosinec – 33 stran",
+      "valid_from": "2026-12-04",
+      "valid_to": "2026-12-31",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=b3bce98f-66e4-42fb-967d-b2127c7cd4da",
+      "cover_url": "assets/leaflet-thumbnails/8a52452c59f539647a123daf.webp",
+      "cover_bytes": 46590
     }
   ]
 }
