@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-09",
-  "generated_at": "2026-12-09T22:41:21.360633+00:00",
+  "day": "2026-12-10",
+  "generated_at": "2026-12-09T23:15:07.322581+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -31,13 +31,13 @@
       "store_slug": "lidl",
       "store_name": "Lidl",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://lidl.cz",
-      "leaflet_key": "lidl-a55c6940-b144-4cb4-9518-451d52d38107",
+      "leaflet_key": "lidl-787339a3-bc1a-4c1a-abf1-be021e9740f4",
       "title": "Aktuální leták",
-      "valid_from": "2026-12-07",
-      "valid_to": "2026-12-09",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a55c6940-b144-4cb4-9518-451d52d38107",
-      "cover_url": "assets/leaflet-thumbnails/d74aa6fcfc0ea27549d22714.webp",
-      "cover_bytes": 45246
+      "valid_from": "2026-12-10",
+      "valid_to": "2026-12-13",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=787339a3-bc1a-4c1a-abf1-be021e9740f4",
+      "cover_url": "assets/leaflet-thumbnails/0cbfeb03a1fe344b106eb49e.webp",
+      "cover_bytes": 45128
     },
     {
       "store_slug": "makro",
