@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": "2026-12-14",
-  "generated_at": "2026-12-13T23:15:43.684957+00:00",
+  "generated_at": "2026-12-13T23:40:38.705735+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -26,18 +26,6 @@
       "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=b7f91988-cb28-48ad-866a-4e9da1eaaf54",
       "cover_url": "assets/leaflet-thumbnails/89322b5c2b634be75a42b5fe.webp",
       "cover_bytes": 48632
-    },
-    {
-      "store_slug": "makro",
-      "store_name": "Makro",
-      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://makro.cz",
-      "leaflet_key": "makro-862c5be3-28f5-48fe-9480-e32b569ee4f8",
-      "title": "MAKRO – Maloobchod",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-15",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=862c5be3-28f5-48fe-9480-e32b569ee4f8",
-      "cover_url": "assets/leaflet-thumbnails/b91b5ad522503442f4222c2b.webp",
-      "cover_bytes": 31164
     },
     {
       "store_slug": "albert",
