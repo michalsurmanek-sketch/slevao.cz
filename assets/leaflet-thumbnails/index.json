@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "day": "2026-12-14",
-  "generated_at": "2026-12-14T22:41:36.032226+00:00",
+  "day": "2026-12-15",
+  "generated_at": "2026-12-14T23:16:33.276803+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
       "store_name": "OBI",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://obi.cz",
-      "leaflet_key": "obi-79f1bb7b-2824-47a6-bcf3-8efba772edbc",
-      "title": "Obi inspiruje",
-      "valid_from": "2026-11-15",
-      "valid_to": "2026-12-14",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=79f1bb7b-2824-47a6-bcf3-8efba772edbc",
-      "cover_url": "assets/leaflet-thumbnails/c5336e14fdd15fc963a4e2b1.webp",
-      "cover_bytes": 35256
+      "leaflet_key": "obi-756d3c45-0334-48b5-9481-ad48ccdeb8be",
+      "title": "Vše pro vaše kouzelné vánoce",
+      "valid_from": "2026-12-01",
+      "valid_to": "2026-12-31",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=756d3c45-0334-48b5-9481-ad48ccdeb8be",
+      "cover_url": "assets/leaflet-thumbnails/97d9da26554424ceb4146e48.webp",
+      "cover_bytes": 40208
     },
     {
       "store_slug": "kaufland",
