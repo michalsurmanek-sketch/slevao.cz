@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-15",
-  "generated_at": "2026-12-15T22:42:07.003206+00:00",
+  "day": "2026-12-16",
+  "generated_at": "2026-12-15T23:21:51.260380+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -19,13 +19,13 @@
       "store_slug": "kaufland",
       "store_name": "Kaufland",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://kaufland.cz",
-      "leaflet_key": "kaufland-b7f91988-cb28-48ad-866a-4e9da1eaaf54",
-      "title": "Kaufland – aktuální leták",
-      "valid_from": "2026-12-14",
-      "valid_to": "2026-12-15",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=b7f91988-cb28-48ad-866a-4e9da1eaaf54",
-      "cover_url": "assets/leaflet-thumbnails/89322b5c2b634be75a42b5fe.webp",
-      "cover_bytes": 48632
+      "leaflet_key": "kaufland-48597dc2-2918-4c8d-b2fd-b8d714098788",
+      "title": "Kaufland – spotřební zboží",
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-20",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=48597dc2-2918-4c8d-b2fd-b8d714098788",
+      "cover_url": "assets/leaflet-thumbnails/3a0353e22a56571d73625cdb.webp",
+      "cover_bytes": 42158
     },
     {
       "store_slug": "lidl",
@@ -40,28 +40,40 @@
       "cover_bytes": 46422
     },
     {
+      "store_slug": "makro",
+      "store_name": "Makro",
+      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://makro.cz",
+      "leaflet_key": "makro-8cfe8cdf-5fa8-454d-bd68-21c323e034c9",
+      "title": "MAKRO – Maloobchod",
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-31",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=8cfe8cdf-5fa8-454d-bd68-21c323e034c9",
+      "cover_url": "assets/leaflet-thumbnails/a14e257816c84fc33193c3be.webp",
+      "cover_bytes": 44792
+    },
+    {
       "store_slug": "albert",
       "store_name": "Albert",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://albert.cz",
-      "leaflet_key": "albert-7c48f3b5-9bdc-46e4-8805-aef255616977",
+      "leaflet_key": "albert-ab9ab702-5b18-4d81-9aa8-aabe6b93dfdc",
       "title": "Albert supermarket – akční leták",
-      "valid_from": "2026-12-09",
-      "valid_to": "2026-12-15",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=7c48f3b5-9bdc-46e4-8805-aef255616977",
-      "cover_url": "assets/leaflet-thumbnails/90d28d5a6e5d7cf7ef4f6bfd.webp",
-      "cover_bytes": 47476
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-20",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=ab9ab702-5b18-4d81-9aa8-aabe6b93dfdc",
+      "cover_url": "assets/leaflet-thumbnails/d583fad4b76da4b3953e3e9e.webp",
+      "cover_bytes": 51556
     },
     {
       "store_slug": "terno",
       "store_name": "Terno",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://terno.cz",
-      "leaflet_key": "terno-268e865e-db35-4efc-8f16-2a79f6855d7d",
+      "leaflet_key": "terno-1f8c291c-336d-466f-974b-44b102897253",
       "title": "Aktuální leták",
-      "valid_from": "2026-12-09",
-      "valid_to": "2026-12-15",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=268e865e-db35-4efc-8f16-2a79f6855d7d",
-      "cover_url": "assets/leaflet-thumbnails/695c927ea6ec040357657f42.webp",
-      "cover_bytes": 56254
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=1f8c291c-336d-466f-974b-44b102897253",
+      "cover_url": "assets/leaflet-thumbnails/9c82a18d4678253bca799096.webp",
+      "cover_bytes": 56984
     },
     {
       "store_slug": "teta",
