@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": "2026-12-15",
-  "generated_at": "2026-12-15T12:48:52.990673+00:00",
+  "generated_at": "2026-12-15T13:19:20.304410+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -67,12 +67,12 @@
       "store_slug": "teta",
       "store_name": "Teta drogerie",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://tetadrogerie.cz",
-      "leaflet_key": "teta-8d58ca83-b6eb-4a14-87b5-b49a8791ea26",
+      "leaflet_key": "teta-a789a351-a874-40b7-b654-4b8f3abb8281",
       "title": "Aktuální leták",
-      "valid_from": "2026-12-02",
+      "valid_from": "2026-11-23",
       "valid_to": "2026-12-28",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=8d58ca83-b6eb-4a14-87b5-b49a8791ea26",
-      "cover_url": "assets/leaflet-thumbnails/5cb545288f2a269872418051.webp",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a789a351-a874-40b7-b654-4b8f3abb8281",
+      "cover_url": "assets/leaflet-thumbnails/92af512e3c525b978453306f.webp",
       "cover_bytes": 44198
     },
     {
