@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-22",
-  "generated_at": "2026-12-22T22:40:47.978778+00:00",
+  "day": "2026-12-23",
+  "generated_at": "2026-12-22T23:13:01.283921+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -55,13 +55,13 @@
       "store_slug": "terno",
       "store_name": "Terno",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://terno.cz",
-      "leaflet_key": "terno-1f8c291c-336d-466f-974b-44b102897253",
+      "leaflet_key": "terno-e1d06454-821b-4512-9af1-e420c66905dc",
       "title": "Aktuální leták",
-      "valid_from": "2026-12-16",
-      "valid_to": "2026-12-22",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=1f8c291c-336d-466f-974b-44b102897253",
-      "cover_url": "assets/leaflet-thumbnails/9c82a18d4678253bca799096.webp",
-      "cover_bytes": 56984
+      "valid_from": "2026-12-23",
+      "valid_to": "2026-12-31",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=e1d06454-821b-4512-9af1-e420c66905dc",
+      "cover_url": "assets/leaflet-thumbnails/f86a1181b5d70792ee2b8cba.webp",
+      "cover_bytes": 61752
     },
     {
       "store_slug": "teta",
