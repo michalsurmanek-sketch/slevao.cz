@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-24",
-  "generated_at": "2026-12-24T22:42:23.809384+00:00",
+  "day": "2026-12-25",
+  "generated_at": "2026-12-24T23:13:18.273969+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -19,13 +19,13 @@
       "store_slug": "kaufland",
       "store_name": "Kaufland",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://kaufland.cz",
-      "leaflet_key": "kaufland-3fd1f0da-c5d5-4b66-9795-5465b7cb9dfb",
+      "leaflet_key": "kaufland-45121f48-65e3-43d6-997f-eaebfe77a745",
       "title": "Kaufland – aktuální leták",
-      "valid_from": "2026-11-25",
-      "valid_to": "2026-12-24",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=3fd1f0da-c5d5-4b66-9795-5465b7cb9dfb",
-      "cover_url": "assets/leaflet-thumbnails/8f3fb7610881e3603fa233ef.webp",
-      "cover_bytes": 46880
+      "valid_from": "2026-12-23",
+      "valid_to": "2026-12-27",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=45121f48-65e3-43d6-997f-eaebfe77a745",
+      "cover_url": "assets/leaflet-thumbnails/80562693b6affddd0a910291.webp",
+      "cover_bytes": 42728
     },
     {
       "store_slug": "makro",
@@ -43,13 +43,13 @@
       "store_slug": "albert",
       "store_name": "Albert",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://albert.cz",
-      "leaflet_key": "albert-4ebedbf8-1bfa-406f-bd59-860b130714dc",
-      "title": "Albert supermarket – akční leták",
-      "valid_from": "2026-12-21",
-      "valid_to": "2026-12-24",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=4ebedbf8-1bfa-406f-bd59-860b130714dc",
-      "cover_url": "assets/leaflet-thumbnails/158055b1f8ddb40ac0574583.webp",
-      "cover_bytes": 49526
+      "leaflet_key": "albert-a5097345-08dc-41cc-a37f-3966b35f678e",
+      "title": "Albert supermarket – značkový katalog",
+      "valid_from": "2026-12-02",
+      "valid_to": "2027-01-03",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a5097345-08dc-41cc-a37f-3966b35f678e",
+      "cover_url": "assets/leaflet-thumbnails/34a45aa8c8359ea0b873b151.webp",
+      "cover_bytes": 48958
     },
     {
       "store_slug": "terno",
