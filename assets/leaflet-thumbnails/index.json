@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-26",
-  "generated_at": "2026-12-26T22:40:39.314995+00:00",
+  "day": "2026-12-27",
+  "generated_at": "2026-12-26T23:12:01.337741+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -43,13 +43,13 @@
       "store_slug": "albert",
       "store_name": "Albert",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://albert.cz",
-      "leaflet_key": "albert-a5097345-08dc-41cc-a37f-3966b35f678e",
-      "title": "Albert supermarket – značkový katalog",
-      "valid_from": "2026-12-02",
+      "leaflet_key": "albert-0f719344-a93e-4f34-a6e6-6bc28a833237",
+      "title": "Albert supermarket – akční leták",
+      "valid_from": "2026-12-27",
       "valid_to": "2027-01-03",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=a5097345-08dc-41cc-a37f-3966b35f678e",
-      "cover_url": "assets/leaflet-thumbnails/34a45aa8c8359ea0b873b151.webp",
-      "cover_bytes": 48958
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=0f719344-a93e-4f34-a6e6-6bc28a833237",
+      "cover_url": "assets/leaflet-thumbnails/18a3867571ca642e27833505.webp",
+      "cover_bytes": 51024
     },
     {
       "store_slug": "terno",
