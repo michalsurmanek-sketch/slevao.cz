@@ -1,20 +1,8 @@
 {
   "version": 1,
   "day": "2026-12-27",
-  "generated_at": "2026-12-26T23:40:12.737419+00:00",
+  "generated_at": "2026-12-27T00:34:08.991664+00:00",
   "leaflets": [
-    {
-      "store_slug": "obi",
-      "store_name": "OBI",
-      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://obi.cz",
-      "leaflet_key": "obi-756d3c45-0334-48b5-9481-ad48ccdeb8be",
-      "title": "Vše pro vaše kouzelné vánoce",
-      "valid_from": "2026-12-01",
-      "valid_to": "2026-12-31",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=756d3c45-0334-48b5-9481-ad48ccdeb8be",
-      "cover_url": "assets/leaflet-thumbnails/97d9da26554424ceb4146e48.webp",
-      "cover_bytes": 40208
-    },
     {
       "store_slug": "kaufland",
       "store_name": "Kaufland",
