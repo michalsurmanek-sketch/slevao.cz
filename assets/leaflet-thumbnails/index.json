@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": "2026-12-27",
-  "generated_at": "2026-12-27T22:12:20.250126+00:00",
+  "day": "2026-12-28",
+  "generated_at": "2026-12-27T23:11:55.204197+00:00",
   "leaflets": [
     {
       "store_slug": "obi",
@@ -19,13 +19,13 @@
       "store_slug": "kaufland",
       "store_name": "Kaufland",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://kaufland.cz",
-      "leaflet_key": "kaufland-45121f48-65e3-43d6-997f-eaebfe77a745",
-      "title": "Kaufland – aktuální leták",
-      "valid_from": "2026-12-23",
-      "valid_to": "2026-12-27",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=45121f48-65e3-43d6-997f-eaebfe77a745",
-      "cover_url": "assets/leaflet-thumbnails/80562693b6affddd0a910291.webp",
-      "cover_bytes": 42728
+      "leaflet_key": "kaufland-0dd43693-d445-4895-b53e-2acef8dc725c",
+      "title": "Kaufland – spotřební zboží",
+      "valid_from": "2026-12-28",
+      "valid_to": "2027-01-05",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=0dd43693-d445-4895-b53e-2acef8dc725c",
+      "cover_url": "assets/leaflet-thumbnails/5f34aa72315b825049605c04.webp",
+      "cover_bytes": 50270
     },
     {
       "store_slug": "makro",
