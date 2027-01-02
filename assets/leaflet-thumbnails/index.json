@@ -1,19 +1,31 @@
 {
   "version": 1,
-  "day": "2027-01-01",
-  "generated_at": "2027-01-01T21:16:07.544221+00:00",
+  "day": "2027-01-02",
+  "generated_at": "2027-01-02T02:11:02.961995+00:00",
   "leaflets": [
     {
       "store_slug": "kaufland",
       "store_name": "Kaufland",
       "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://kaufland.cz",
-      "leaflet_key": "kaufland-0dd43693-d445-4895-b53e-2acef8dc725c",
-      "title": "Kaufland – spotřební zboží",
-      "valid_from": "2026-12-28",
+      "leaflet_key": "kaufland-e5078bed-f9e6-48bb-a60a-49f95dcd71ed",
+      "title": "Kaufland – aktuální leták",
+      "valid_from": "2027-01-02",
       "valid_to": "2027-01-05",
-      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=0dd43693-d445-4895-b53e-2acef8dc725c",
-      "cover_url": "assets/leaflet-thumbnails/5f34aa72315b825049605c04.webp",
-      "cover_bytes": 50270
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=e5078bed-f9e6-48bb-a60a-49f95dcd71ed",
+      "cover_url": "assets/leaflet-thumbnails/d8abb699520038258fbef823.webp",
+      "cover_bytes": 49966
+    },
+    {
+      "store_slug": "makro",
+      "store_name": "Makro",
+      "logo_url": "https://www.google.com/s2/favicons?sz=256&domain_url=https://makro.cz",
+      "leaflet_key": "makro-26f71a6f-4113-4a46-a13a-d5fcb98148f8",
+      "title": "MAKRO – Maloobchod",
+      "valid_from": "2027-01-02",
+      "valid_to": "2027-01-12",
+      "preview_url": "https://uhampjdqjxmbhaptgitn.supabase.co/functions/v1/store-leaflet-document?import_id=26f71a6f-4113-4a46-a13a-d5fcb98148f8",
+      "cover_url": "assets/leaflet-thumbnails/cdad3e287783a191be42c7e7.webp",
+      "cover_bytes": 29482
     },
     {
       "store_slug": "albert",
